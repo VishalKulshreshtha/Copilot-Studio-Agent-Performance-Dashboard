@@ -153,19 +153,6 @@ The default minimum volume is configurable in the collector, but the dashboard s
 | `Show-PowerPlatformAgentDashboard.ps1` | Builds the local HTML dashboard from report JSON. |
 | `docs/dashboard-example.png` | Fictional dashboard preview. |
 
-## Before publishing to GitHub
-
-Review the staged files, image and repository visibility. Do not upload generated reports or live customer screenshots without authorization. Create a repository through your organization's approved GitHub process, then from this folder use the remote URL provided by GitHub:
-
-```powershell
-git init
-git add .gitignore README.md docs\dashboard-example.png *.ps1
-git status
-git diff --cached
-git commit -m "Add agent performance dashboard"
-git branch -M main
-git remote add origin <repository-url>
-git push -u origin main
 ```
 
 Review your organization's security, licensing and publication requirements before pushing. No license is included; add one only after the owner chooses and approves it.
